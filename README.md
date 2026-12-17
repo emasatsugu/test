@@ -14,3 +14,9 @@ The app can:
 Tasks stay on the device between launches.
 
 Tests run with the TodoTracker scheme on an iPhone simulator. They cover the filters, storage, and the add, complete, and delete flow.
+
+## Layout
+
+- `TodoTracker/` holds the app
+- `TodoTrackerTests/` holds the unit tests
+- `TodoTrackerUITests/` holds the UI tests
